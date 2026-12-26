@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBWorld | Hilfe & Tutorial</title>
+<link rel="icon" type="image/png" href="logo.png">
+
+<style>
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:Segoe UI,Arial,sans-serif;
+  color:#effff2;
+  background:radial-gradient(ellipse at top,#19452a,#080f0b 70%);
+}
+
+nav{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+  padding:18px 8%;
+  background:#101e15;
+  border-bottom:1px solid #284b32;
+}
+
+.logo{
+  font-size:28px;
+  font-weight:900;
+  color:#79ff8b;
+}
+
+.links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#b5e5bf;
+  padding:12px 16px;
+  border-radius:12px;
+}
+
+nav a:hover,.active{
+  background:#203d29;
+  color:#a0ffab;
+}
+
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+.heading{
+  text-align:center;
+  margin-bottom:40px;
+}
+
+.badge{
+  display:inline-block;
+  color:#a3ffb0;
+  background:#203d29;
+  border:1px solid #3c7047;
+  padding:8px 16px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+
+h1{
+  font-size:clamp(42px,8vw,85px);
+  letter-spacing:-3px;
+  margin:15px 0;
+  color:#83ff92;
+}
+
+p,li{
+  color:#b3cbb9;
+  line-height:1.7;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));
+  gap:20px;
+}
+
+.card{
+  padding:25px;
+  border-radius:20px;
+  background:linear-gradient(145deg,#192e20,#101c14);
+  border:1px solid #2c4933;
+}
+
+.icon{
+  width:55px;
+  height:55px;
+  display:grid;
+  place-items:center;
+  border-radius:15px;
+  background:#25462e;
+  font-size:28px;
+}
+
+h2{
+  font-size:26px;
+  margin:18px 0 10px;
+}
+
+h3{color:#a3ffb0}
+
+ol,ul{padding-left:22px}
+
+li{margin-bottom:8px}
+
+.address{
+  background:#0b160e;
+  border:1px solid #36563e;
+  border-radius:10px;
+  padding:12px;
+  color:#91ff9d;
+  overflow-wrap:anywhere;
+}
+
+.faq{
+  margin-top:35px;
+}
+
+details{
+  background:#15251a;
+  border:1px solid #2c4933;
+  border-radius:14px;
+  padding:17px 20px;
+  margin-bottom:12px;
+}
+
+summary{
+  cursor:pointer;
+  font-weight:700;
+  color:#d5ffdc;
+}
+
+details[open] summary{
+  color:#83ff92;
+}
+
+footer{
+  text-align:center;
+  padding:30px;
+  color:#809988;
+  border-top:1px solid #223829;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">◆ CBWorld</div>
+  <div class="links">
+    <a href="index.html">Startseite</a>
+    <a href="link.html">Serverliste</a>
+    <a href="vote.html">Voten</a>
+    <a href="tutorial.html" class="active">Tutorial</a>
+    <a href="wiki.html">Wiki</a>
+  </div>
+</nav>
+
+<main>
+
+  <div class="heading">
+    <span class="badge">CBWORLD HILFE</span>
+    <h1>Tutorial</h1>
+    <p>Alles, was du für deinen Start auf CBWorld wissen musst.</p>
+  </div>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="icon">🎮</div>
+      <h2>Server beitreten</h2>
+      <ol>
+        <li>Öffne Minecraft.</li>
+        <li>Gehe bei Java auf Multiplayer.</li>
+        <li>Klicke auf „Server hinzufügen“.</li>
+        <li>Trage die Serveradresse ein.</li>
+        <li>Speichere und verbinde dich.</li>
+      </ol>
+      <p>Beispieladresse</p>
+      <div class="address">141.95.47.55:10071</div>
+    </article>
+
+    <article class="card">
+      <div class="icon">🌍</div>
+      <h2>Server Übersicht</h2>
+      <ul>
+        <li><b>Event-1</b> – Events</li>
+        <li><b>Farm-1</b> – Farmen</li>
+        <li><b>Nether-1</b> – Nether-Welt</li>
+        <li><b>CB1</b> – CBWorld</li>
+        <li><b>Lobby-1</b> – Lobby</li>
+        <li><b>PVP-1</b> – Spielerduelle</li>
+      </ul>
+      <p>Den aktuellen eingetragenen Status findest du in der Serverliste.</p>
+    </article>
+
+    <article class="card">
+      <div class="icon">⛏️</div>
+      <h2>Anfänger Tipps</h2>
+      <ul>
+        <li>Sammle zuerst Holz und baue Werkzeuge.</li>
+        <li>Baue dir eine sichere Unterkunft.</li>
+        <li>Sammle Essen für deine Reise.</li>
+        <li>Respektiere die Bauwerke anderer Spieler.</li>
+        <li>Lies die Serverregeln, bevor du loslegst.</li>
+      </ul>
+    </article>
+
+  </div>
+
+  <section class="faq">
+    <h2>❓ Häufige Fragen</h2>
+
+    <details>
+      <summary>Warum kann ich nicht joinen?</summary>
+      <p>
+        Prüfe deine Internetverbindung, die Serveradresse
+        und deine Minecraft-Version. Schau auch in die
+        Serverliste, ob der Server in Wartung oder offline ist.
+      </p>
+    </details>
+
+    <details>
+      <summary>Was bedeutet „In Wartung“?</summary>
+      <p>
+        Der Server wird gerade bearbeitet. Es kann sein,
+        dass du vorübergehend nicht darauf spielen kannst.
+      </p>
+    </details>
+
+    <details>
+      <summary>Was bedeutet Offline?</summary>
+      <p>
+        Der Server ist momentan nicht verfügbar.
+        Schau später noch einmal nach.
+      </p>
+    </details>
+
+    <details>
+      <summary>Wie kann ich CBWorld voten?</summary>
+      <p>
+        Öffne oben den Menüpunkt „Voten“ und wähle
+        eine Vote-Seite aus.
+      </p>
+    </details>
+
+    <details>
+      <summary>Welche Minecraft-Version brauche ich?</summary>
+      <p>
+        Nutze die 1.21.11 bis zu 26.4.1
+      </p>
+    </details>
+  </section>
+
+    <details>
+      <summary>Wie kan ich anfangen?</summary>
+      <p>
+        Um anzufangen kanst du auf unseren Wiki seite gehen um dort Hilfe/infos zu erhalten!
+      </p>
+    </details>
+  </section>
+
+
+</main>
+
+<footer>© CBWorld · Minecraft Network</footer>
+
+</body>
+</html>
